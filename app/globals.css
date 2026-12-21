@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* 웹 발행 가능한 폰트일 시, 붙여넣고 아래에 --font로 변수 넣고 -- 내가 넣고 싶은 곳 <ui>에 className으로 넣기 */
+
+@font-face {
+  font-family: "Nemobandeut";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611271113@nemobandeut-regular/nemobandeut-regular/NemoBandeut-Regular.woff2")
+    format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@theme {
+  --color-background: #000000; /* 바탕 */
+  --color-foreground: #ffffff; /* 글자 21:1 */
+  --color-primary: #ffa31a; /* 브랜드 색 앰버 10.5:1 */
+  --color-accent: #2e3e3e; /* 마우스를 올린 버튼 배경, 푸터 위에 선 여기서 푸터란 페이지 아래 정보 들어가는 곳 그 위에 선에 쓰인다는 뜻*/
+  --color-muted-foreground: #a3a3a3; /* 보조 글자 */
+  --color-border: #4f4f4f; /* 테두리 */
+
+  --font-Nemobandeut: "Nemobandeut", sans-serif; /* 네모반듯 글꼴 */
+}
+
+@theme inline {
+  --font-sans: var(--font-pretendard), --font-sans: var(--font-gamdasal);
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+
+  /* 키보드로 옮겨 간 곳에 흰 테두리 */
+  :focus-visible {
+    outline: 2px solid var(--color-foreground);
+    outline-offset: 3px;
+  }
+}
