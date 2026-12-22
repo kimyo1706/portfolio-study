@@ -1,12 +1,10 @@
-import { SrvRecord } from "dns";
-
-/* 분야 하나의 모양: 주소에 쓰는 id 와 화면에 보이는 이름 */
+// 분야 하나의 모양: 주소에 쓰는 id와 화면에 보이는 이름
 export type Category = {
   id: string;
   label: string;
 };
 
-/* 직업에 딸린 영상, 그림 하나의 모양*/
+// 작업에 딸린 영상,그림 하나의 모양
 export type WorkMedia =
   | { type: "youtube"; videoId: string; title: string; vertical?: boolean }
   | {
@@ -24,7 +22,7 @@ export type WorkMedia =
       height: number;
     };
 
-//작업 하나의 모양
+// 작업 하나의 모양
 export type Work = {
   slug: string; // 주소에 쓰는 이름: /works/<slug>
   title: string;

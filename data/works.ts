@@ -1,6 +1,6 @@
 import { Work } from "@/types/work";
 
-export const works = [
+export const works: Work[] = [
   {
     slug: "sample-brand-film",
     title: "첫 잔 — 동네 카페 브랜드 필름",
@@ -718,7 +718,7 @@ export const works = [
 export const Works: Work[] = [];
 
 //공개한 작업만, 최근 것부터
-export function getPubLishdWorks() {
+export function getPublishedWorks() {
   return works
     .filter((work) => work.published)
     .sort((a, b) => b.period.localeCompare(a.period));

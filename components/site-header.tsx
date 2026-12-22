@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { profile } from "@/data/profile";
-import { categories } from "@/data/cotegories";
+import { categories } from "@/data/categories";
 import { HeaderNav, HeaderNavFallback } from "./header-nav";
 import { Suspense } from "react";
 import { MobileMenu } from "./mobile-menu";
