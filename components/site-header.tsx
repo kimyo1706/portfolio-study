@@ -6,6 +6,7 @@ import { Suspense } from "react";
 import { MobileMenu } from "./mobile-menu";
 import { Search } from "lucide-react";
 import { SearchDialog } from "./search-dialog";
+import { getPublishedWorks } from "@/data/works";
 
 // 메뉴 다섯 개 — 분야 세 개 + 전체 작업 + 소개
 const navItems = [
@@ -39,7 +40,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="ml-auto flex items-center gap-3 sm:gap-5">
-          <SearchDialog />
+          <SearchDialog works={getPublishedWorks()} />
           <MobileMenu items={navItems} />
         </div>
       </div>
